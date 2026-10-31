@@ -24,8 +24,6 @@ The project is divided into the following files:
 | contact.h | Defines structures, constants, and function declarations. |
 | file.c | Handles saving and loading contacts from the CSV file. |
 | file.h | Contains file-handling function declarations. |
-| ui.c | Contains functions for displaying menus, messages, and contact details. |
-| ui.h | Contains UI function declarations. |
 | populate.c | Contains sample contact information. |
 | populate.h | Contains the population function declaration. |
 | contacts.csv | Stores contact information permanently. |
